@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diwin Joshua | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Diwin Joshua, a Computer Science Graduate specializing in Data Analysis, Machine Learning, and Cybersecurity.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Diwin<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact" class="btn-primary">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="greeting">Hello, I'm</p>
+                <h1>Diwin Joshua</h1>
+                <h2>Computer Science Graduate</h2>
+                <div class="contact-info-mini">
+                    <span><i class="fas fa-map-marker-alt"></i> Chennai, India</span>
+                    <span><i class="fas fa-envelope"></i> DIWINJOSHUA@GMAIL.COM</span>
+                </div>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> Download Resume</a>
+                </div>
+            </div>
+            <!-- Placeholder key for user to upload image later or I can generate one if asked, 
+                 but for now using a placeholder div or check if I can extract from resume image (not possible directly to file) -->
+            <!-- Using a stylish placeholder for now -->
+            <div class="hero-image-placeholder">
+                <div class="image-blob">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">Summary</p>
+            <div class="about-content">
+                <p>Self-motivated and hardworking fresher seeking for an opportunity to work in a challenging
+                    environment to prove my skills and utilize my knowledge & intelligence in the growth of the
+                    organization.</p>
+                <div class="personal-details">
+                    <div class="detail-item">
+                        <strong>Date of Birth:</strong> 2004-04-09
+                    </div>
+                    <div class="detail-item">
+                        <strong>Gender:</strong> Male
+                    </div>
+                    <div class="detail-item">
+                        <strong>Languages:</strong> English, Tamil
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming</h3>
+                    <ul>
+                        <li>Java</li>
+                        <li>C++</li>
+                        <li>Python</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-chart-line"></i> Data & Analysis</h3>
+                    <ul>
+                        <li>Data Analysis</li>
+                        <li>Risk Assessment</li>
+                        <li>Data Entry</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-terminal"></i> Tools & OS</h3>
+                    <ul>
+                        <li>Linux OS Knowledge</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Nov 2024 - Feb 2025</div>
+                    <div class="timeline-content">
+                        <h3>Internship</h3>
+                        <h4>Central Leather Research Institute (CLRI), Chennai</h4>
+                        <ul>
+                            <li>Developed a data-driven export forecasting dashboard using both ARIMA and LSTM models to
+                                predict export values of hides & skins from India to various countries.</li>
+                            <li>The project improved forecast accuracy over baseline statistical models and enabled
+                                simulation of scenario changes in input features for 'what-if' analysis.</li>
+                            <li>Handled time-series preprocessing (interpolation & scaling), trained deep learning
+                                models with automated forecasting, and visualized actual vs forecasted data using
+                                Streamlit.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="project-card">
+                <h3>Predictive Analysis for Export Forecast using ARIMA and LSTM</h3>
+                <p>This project aims to build a reliable and precise export forecasting model by combining the strengths
+                    of ARIMA and LSTM in a hybrid framework.</p>
+                <p>By integrating ARIMA and LSTM, the model utilizes ARIMA for detecting structured patterns and
+                    seasonality, while LSTM captures deeper, non-linear dependencies over time.</p>
+                <p>The goal is to enhance the precision of export predictions, especially in volatile and dynamic
+                    economic conditions. Additionally, the project seeks to provide a user-friendly interface that
+                    enables policymakers, trade analysts, and businesses to generate real-time forecasts, identify
+                    patterns and support strategic decision-making through data-backed analysis.</p>
+                <div class="project-links" style="margin-top: 20px;">
+                    <a href="https://github.com/diwinjoshua123/gdp-dashboard" target="_blank" class="btn btn-primary"><i
+                            class="fab fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <div class="edu-card">
+                    <h3>B.Tech/B.E. | Computer Science</h3>
+                    <p class="school">SRM Institute of Science & Technology, Chennai</p>
+                    <p class="grade">GPA: 8.8%</p>
+                    <span class="status">Graduate</span>
+                </div>
+                <div class="edu-card">
+                    <h3>Class XII | Computer Science</h3>
+                    <p class="school">St. Michael's Academy, Chennai, TN</p>
+                    <p class="date">01/2021</p>
+                    <p class="grade">GPA: 81%</p>
+                </div>
+                <div class="edu-card">
+                    <h3>Class X | Computer Science</h3>
+                    <p class="school">St. Michael's Academy, Chennai, TN</p>
+                    <p class="date">01/2019</p>
+                    <p class="grade">GPA: 75%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="cert-card">
+                <i class="fas fa-certificate cert-icon"></i>
+                <div class="cert-info">
+                    <h3>Google Cybersecurity Professional Certificate</h3>
+                    <p>I have successfully completed the Google Cybersecurity Professional Certificate, gaining hands-on
+                        skills in threat detection, risk mitigation, and the use of tools like Linux, Python and SIEM.
+                        I'm now equipped to step into entry-level cybersecurity roles with a solid foundation.</p>
+                    <a href="https://coursera.org/share/197830eb3e31db6d078adc5eed6bab63" target="_blank"
+                        class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>DIWINJOSHUA@GMAIL.COM</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>+91 8667239960</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Location</h3>
+                    <p>CHENNAI, India 600020</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Diwin Joshua. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
